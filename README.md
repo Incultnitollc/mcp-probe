@@ -1,6 +1,8 @@
 ![mcp-probe — one command to diagnose your MCP server](https://raw.githubusercontent.com/Incultnitollc/mcp-probe/main/og-card.png)
 
 # mcp-probe
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-incultnitollc-mcp-probe-79fbc9ae/badge.svg)](https://www.tensorblock.co/mcp/servers/github-incultnitollc-mcp-probe-79fbc9ae)
+
 
 **One command to diagnose your MCP server.**
 
